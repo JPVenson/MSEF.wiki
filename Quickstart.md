@@ -23,6 +23,10 @@ Create a DLL called (Name is just Semantic sugar) *.Contracts.dll where * is you
 
 ## Step 4
 
+Implement your interface and mark it for export by using the `ServiceExportAttribute`. 
+
+## Step 5
+
 Ensure that all DLL's are compiled into the same folder as the Startup Project. To enforce this set the Output path of each DLL you use, to the same path like 
 `..\..\..\..\bin\VS Output\`
 This will ensure that the MSEF can find all corresponding DLL's
